@@ -12,6 +12,7 @@
 <p>Have you ever shrunk a photo of a striped shirt and watched weird wavy rainbows appear out of nowhere? Nothing in that photo is actually wavy. Two plain grids just bumped into each other and tricked your eyes.</p>
 <div class="prog" id="prog">Stage 1 of 6 unlocked</div>
 
+
 <section id="s1">
   <h2>Find the ghost wave</h2>
   <p>Grab the box below and drag the top set of lines slowly around the bottom set. Look for giant slow bands that are much thicker than any single line we drew.</p>
@@ -28,6 +29,8 @@
     <label>Layer A spacing <span id="vp1">16</span> px
       <input type="range" id="p1" min="8" max="28" step="0.5" value="16" disabled>
     </label>
+
+    
     <label>Layer B spacing <span id="vp2">18</span> px
       <input type="range" id="p2" min="8" max="28" step="0.5" value="18">
     </label>
@@ -47,6 +50,8 @@
     <label>Tilt angle <span id="vAng3">6</span>°
       <input type="range" id="ang3" min="0" max="90" step="1" value="6">
     </label>
+
+    
   </div>
   <div class="stats" id="msg3">Keep rotating until you calm the waves down near 45 degrees.</div>
 </section>
@@ -71,6 +76,62 @@
   <div class="stats" id="msg4">Shrink the stripes until aliasing hits, then toggle area averaging.</div>
 </section>
 
+<section id="s5" class="locked">
+  <h2>Use the ghost wave like a magnifying glass</h2>
+  <p>Engineers actually use this trick on purpose. A microscopic shift that your bare eye could never spot moves the giant interference band across the whole screen. Slide the fine adjuster until the brightest gap sits right on the red center line.</p>
+  <canvas id="c5" width="660" height="160"></canvas>
+  <div class="controls">
+    <label>Your fine adjustment <span id="vShift">0.0</span> px
+      <input type="range" id="shift" min="-10" max="10" step="0.1" value="0">
+    </label>
+  </div>
+  <div class="row">
+    <button id="chkBtn">Check alignment</button>
+    <button id="newBtn">Try another target</button>
+    <span id="msg5"></span>
+  </div>
+</section>
+
+
+  
+<section id="s6" class="locked">
+  <h2>The print shop sandbox</h2>
+  <p>Color printers stack tiny grids of Cyan, Magenta, and Black ink dots. If any two sit too close in angle, ugly shimmering bands ruin the page. You unlocked every mechanic behind it now, so play around freely. Try keeping all three inks at least 25 degrees apart to form clean little rosettes, or push two together to watch the ghost come back.</p>
+  <div class="row">
+    <button id="badBtn">Show a clashing print</button>
+    <button id="goodBtn">Classic print angles</button>
+  </div>
+  <canvas id="c6" width="660" height="280"></canvas>
+  <div class="controls">
+    <label>Cyan angle <span id="vC">10</span>°
+      <input type="range" id="angC" min="0" max="90" step="1" value="10">
+    </label>
+    <label>Magenta angle <span id="vM">18</span>°
+      <input type="range" id="angM" min="0" max="90" step="1" value="18">
+    </label>
+    <label>Black angle <span id="vK">45</span>°
+      <input type="range" id="angK" min="0" max="90" step="1" value="45">
+    </label>
+    <label>Dot spacing <span id="vSp">12</span> px
+      <input type="range" id="sp" min="8" max="20" step="1" value="12">
+    </label>
+    
+  </div>
+  
+  <div class="stats" id="msg6"></div>
+  
+</section>
+  
+
+<footer>An Explorable Made by Prathika</footer>
+
+
+
+
+
+
+  
+<script src="script.js"></script>
 </body>
 </html>
 
