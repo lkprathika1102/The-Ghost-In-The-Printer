@@ -1,1 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Ghost in the Printer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<img src="orph.webp" alt="Orph" class="top-img">
+<h1>The Ghost in the Printer</h1>
+<p>Have you ever shrunk a photo of a striped shirt and watched weird wavy rainbows appear out of nowhere? Nothing in that photo is actually wavy. Two plain grids just bumped into each other and your eyes tricked you. No Magic Involved You can confirm with Orpheus, although he may be evil.</p>
+<div class="prog" id="prog">Stage 1 of 6 unlocked</div>
+
+<section id="s1">
+  <h2>Find the ghost wave</h2>
+  <p>Grab the box below and drag the top set of lines slowly around the bottom set. Look for giant slow bands that are much thicker than any single line we drew.</p>
+  <canvas id="c1" class="grab" width="660" height="280"></canvas>
+  <div class="stats" id="msg1">Drag the grid around to see the hidden pattern move.</div>
+</section>
+
+<section id="s2" class="locked">
+  <h2>Why does a tiny gap make a huge wave?</h2>
+  <p>Forget tilting the grid for a moment. Here are two flat vertical bars stacked right above their overlap. Wherever a black bar meets a gap, everything turns solid dark. Wherever both bars line up, white gaps stay open. That slow flicker between dark and open is the phantom wave.</p>
+  <p>Try moving the bottom spacing slider and notice how close the two numbers get when the big wave stretches out.</p>
+  <canvas id="c2" width="660" height="190"></canvas>
+  <div class="controls">
+    <label>Layer A spacing <span id="vp1">16</span> px
+      <input type="range" id="p1" min="8" max="28" step="0.5" value="16" disabled>
+    </label>
+    <label>Layer B spacing <span id="vp2">18</span> px
+      <input type="range" id="p2" min="8" max="28" step="0.5" value="18">
+    </label>
+  </div>
+  <div class="row">
+    <button id="saveBtn">Save this observation</button>
+    <span id="msg2">Log 3 different spacings to see the exact rule.</span>
+  </div>
+  <div class="stats" id="ruleBox" style="display:none;"></div>
+</section>
+
+</body>
+</html>
 
