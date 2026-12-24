@@ -9,7 +9,7 @@
 
 <img src="orph.webp" alt="Orph" class="top-img">
 <h1>The Ghost in the Printer</h1>
-<p>Have you ever shrunk a photo of a striped shirt and watched weird wavy rainbows appear out of nowhere? Nothing in that photo is actually wavy. Two plain grids just bumped into each other and your eyes tricked you. No Magic Involved You can confirm with Orpheus, although he may be evil.</p>
+<p>Have you ever shrunk a photo of a striped shirt and watched weird wavy rainbows appear out of nowhere? Nothing in that photo is actually wavy. Two plain grids just bumped into each other and tricked your eyes.</p>
 <div class="prog" id="prog">Stage 1 of 6 unlocked</div>
 
 <section id="s1">
@@ -37,6 +37,38 @@
     <span id="msg2">Log 3 different spacings to see the exact rule.</span>
   </div>
   <div class="stats" id="ruleBox" style="display:none;"></div>
+</section>
+
+<section id="s3" class="locked">
+  <h2>Now try turning the grid</h2>
+  <p>Both layers have the exact same spacing now. No size difference at all. Drag the angle slider and watch how even a tiny tilt makes loud diagonal stripes appear. Keep turning until the harsh banding settles down into a softer diamond pattern near 45 degrees.</p>
+  <canvas id="c3" width="660" height="280"></canvas>
+  <div class="controls">
+    <label>Tilt angle <span id="vAng3">6</span>°
+      <input type="range" id="ang3" min="0" max="90" step="1" value="6">
+    </label>
+  </div>
+  <div class="stats" id="msg3">Keep rotating until you calm the waves down near 45 degrees.</div>
+</section>
+
+<section id="s4" class="locked">
+  <h2>When your screen becomes the second grid</h2>
+  <p>A camera sensor or phone screen is just a fixed grid of square pixels. If you film thin stripes that get narrower than the pixels themselves, each pixel only catches a random slice of black or white. That creates fake thick bars out of thin air. We call that aliasing.</p>
+  <p>Shrink the stripe width below the pixel size to break the image, then switch on area averaging to see how cameras soften the clash.</p>
+  <div class="row">
+    <button id="aaOff" class="active">Raw pixels</button>
+    <button id="aaOn">Area averaging</button>
+  </div>
+  <canvas id="c4" width="660" height="200"></canvas>
+  <div class="controls">
+    <label>Stripe width <span id="vStripe">18</span> px
+      <input type="range" id="stripe" min="4" max="28" step="0.5" value="18">
+    </label>
+    <label>Pixel size <span id="vPx">10</span> px
+      <input type="range" id="px" min="6" max="24" step="1" value="10">
+    </label>
+  </div>
+  <div class="stats" id="msg4">Shrink the stripes until aliasing hits, then toggle area averaging.</div>
 </section>
 
 </body>
